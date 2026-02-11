@@ -1,0 +1,30 @@
+[Competency Framework Overview]
+The Group uses a unified competency framework to define leadership expectations across all brands. It is built on four pillars: Vision, Entrepreneurship, Passion, Trust.
+
+[Vision]
+Definition: Leaders see the long-term picture and align teams with future goals.
+Behavior indicators:
+- Associate: Understands long-term goals and works toward them.
+- Manager: Communicates strategic priorities and aligns resources.
+- Director: Shapes long-term direction and anticipates industry trends.
+
+[Entrepreneurship]
+Definition: Leaders take initiative, innovate, and drive results.
+Behavior indicators:
+- Associate: Takes ownership of tasks and suggests improvements.
+- Manager: Experiments, challenges assumptions, and drives business growth.
+- Director: Creates new business opportunities and inspires bold moves.
+
+[Passion]
+Definition: Leaders bring energy, craftsmanship, and emotional engagement.
+Behavior indicators:
+- Associate: Shows enthusiasm and commitment to quality.
+- Manager: Motivates teams and builds pride around brand values.
+- Director: Creates a culture of excellence and emotional resonance.
+
+[Trust]
+Definition: Leaders build reliability, transparency, and credibility.
+Behavior indicators:
+- Associate: Meets commitments and communicates honestly.
+- Manager: Builds reliable partnerships and provides clarity.
+- Director: Demonstrates integrity and strengthens cross-brand collaboration.

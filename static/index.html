@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Co-Worker Engine — Edtronaut Simulation</title>
+    <meta name="description" content="AI-powered virtual co-workers for Gucci Group leadership simulation">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+    <div class="app">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <span class="logo-icon">🤖</span>
+                    <div>
+                        <h1>AI Co-Worker</h1>
+                        <span class="subtitle">Edtronaut Simulation</span>
+                    </div>
+                </div>
+                <div id="mode-badge" class="badge">loading</div>
+            </div>
+
+            <div class="section-label">CO-WORKERS</div>
+            <div id="agent-list" class="agent-list"></div>
+
+            <div class="section-label">SESSION STATUS</div>
+            <div class="status-panel">
+                <div class="status-row">
+                    <span class="status-label">Turns</span>
+                    <span id="stat-turns" class="status-value">0</span>
+                </div>
+                <div class="status-row">
+                    <span class="status-label">Relationship</span>
+                    <div class="progress-bar">
+                        <div id="stat-rel-bar" class="progress-fill" style="width:50%"></div>
+                    </div>
+                    <span id="stat-rel" class="status-value">50</span>
+                </div>
+                <div class="status-row">
+                    <span class="status-label">Coverage</span>
+                    <div class="progress-bar">
+                        <div id="stat-cov-bar" class="progress-fill coverage-bar" style="width:0%"></div>
+                    </div>
+                    <span id="stat-cov" class="status-value">0%</span>
+                </div>
+            </div>
+
+
+
+            <div class="sidebar-footer">
+                <button id="btn-reset" class="btn-secondary" disabled>Reset Chat</button>
+            </div>
+        </aside>
+
+        <main class="chat-area">
+            <div class="chat-header">
+                <div class="agent-info">
+                    <span class="agent-avatar" id="active-avatar">?</span>
+                    <div>
+                        <div id="active-name" class="agent-name">Select a Co-Worker</div>
+                        <div id="active-title" class="agent-title">Choose from the sidebar to begin</div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="chat-messages" class="chat-messages">
+                <div class="welcome-screen">
+                    <div class="welcome-icon">💼</div>
+                    <h2>Welcome, OD Director</h2>
+                    <p>You've just joined Group HR at Gucci Group. Your mission: design and roll out a leadership
+                        competency framework across 9 luxury brands in 5 European markets.</p>
+                    <div class="welcome-hints">
+                        <div class="hint-card">
+                            <strong>Module 1</strong> — Talk to <em>CEO Marco</em>: Frame the problem statement, explore
+                            Group DNA, understand brand autonomy vs. Group needs
+                        </div>
+                        <div class="hint-card">
+                            <strong>Module 2</strong> — Talk to <em>CHRO Elena</em>: Design the competency model (4
+                            pillars), build the 360° instrument blueprint, plan use cases
+                        </div>
+                        <div class="hint-card">
+                            <strong>Module 3</strong> — Talk to <em>Sophie</em>: Regional rollout, train-the-trainer
+                            plan, change risks, KPI measurement, rollout playbook
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chat-input-area">
+                <div class="input-wrapper">
+                    <textarea id="input-message" placeholder="Type your message..." rows="1" disabled></textarea>
+                    <button id="btn-send" disabled>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M22 2L11 13" />
+                            <path d="M22 2L15 22L11 13L2 9L22 2Z" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="/static/app.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,6 @@
+[Use Cases for the Competency Model]
+1. Recruitment: Evaluate candidate fit based on Group leadership pillars.
+2. Performance Appraisal: Assess behaviors aligned with Vision, Entrepreneurship, Passion, Trust.
+3. Talent Development: Plan learning programs and coaching around competency gaps.
+4. Mobility: Identify leaders ready for cross-brand or cross-function moves.
+5. Succession Planning: Build a long-term pipeline for critical roles.
